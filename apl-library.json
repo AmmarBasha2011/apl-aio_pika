@@ -1,0 +1,18 @@
+{
+  "name": "aio_pika",
+  "version": "1.0.0",
+  "title": "مكتبة aio_pika للغة APL",
+  "description": "RabbitMQ غير المتزامن. كلمات عربية للغة APL تلف حزمة aio_pika.",
+  "entry": "aio_pika_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aio-pika"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aio_pika"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aio_pika"
+}
