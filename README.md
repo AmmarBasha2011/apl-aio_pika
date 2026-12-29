@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة aio_pika للغة APL
 
 RabbitMQ غير المتزامن. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aio_pika`.
